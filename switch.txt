@@ -1,0 +1,194 @@
+public class Main{
+    public static void main(String[]args){
+       int day1 = 1;
+            switch (day1){
+    case 1:
+        System.out.println("Sunday");
+        break;
+    case 2:
+        System.out.println("Monday");
+        break;
+    case 3:
+        System.out.println("Tuesday");
+        break; 
+    case 4:
+        System.out.println("Wednesday");
+        break; 
+    case 5:
+        System.out.println("Thursday");
+        break;
+    case 6:
+        System.out.println("Friday");
+        break; 
+     case 7:
+        System.out.println("Saturday");
+        break; 
+        
+            }
+        
+       int day2 =  2;
+        switch (day2) {
+            case 1:
+        System.out.println("Sunday");
+        break;
+    case 2:
+        System.out.println("Monday");
+        break;
+    case 3:
+        System.out.println("Tuesday");
+        break; 
+    case 4:
+        System.out.println("Wednesday");
+        break; 
+    case 5:
+        System.out.println("Thursday");
+        break;
+    case 6:
+        System.out.println("Friday");
+        break; 
+     case 7:
+        System.out.println("Saturday");
+        break;   
+}
+int day3 = 3;
+switch(day3){
+    case 1:
+        System.out.println("Sunday");
+        break;
+    case 2:
+        System.out.println("Monday");
+        break;
+    case 3:
+        System.out.println("Tuesday");
+        break; 
+    case 4:
+        System.out.println("Wednesday");
+        break; 
+    case 5:
+        System.out.println("Thursday");
+        break;
+    case 6:
+        System.out.println("Friday");
+        break; 
+     case 7:
+        System.out.println("Saturday");
+        break; 
+}
+int day4 =4;
+switch (day4){
+    case 1:
+        System.out.println("Sunday");
+        break;
+    case 2:
+        System.out.println("Monday");
+        break;
+    case 3:
+        System.out.println("Tuesday");
+        break; 
+    case 4:
+        System.out.println("Wednesday");
+        break; 
+    case 5:
+        System.out.println("Thursday");
+        break;
+    case 6:
+        System.out.println("Friday");
+        break; 
+     case 7:
+        System.out.println("Saturday");
+        break; 
+        
+            }
+           int day5 =5;
+           switch(day5)
+            {
+    case 1:
+        System.out.println("Sunday");
+        break;
+    case 2:
+        System.out.println("Monday");
+        break;
+    case 3:
+        System.out.println("Tuesday");
+        break; 
+    case 4:
+        System.out.println("Wednesday");
+        break; 
+    case 5:
+        System.out.println("Thursday");
+        break;
+    case 6:
+        System.out.println("Friday");
+        break; 
+     case 7:
+        System.out.println("Saturday");
+        break; 
+        
+            }
+            int day6 =6;
+            switch(day6)
+            {
+    case 1:
+        System.out.println("Sunday");
+        break;
+    case 2:
+        System.out.println("Monday");
+        break;
+    case 3:
+        System.out.println("Tuesday");
+        break; 
+    case 4:
+        System.out.println("Wednesday");
+        break; 
+    case 5:
+        System.out.println("Thursday");
+        break;
+    case 6:
+        System.out.println("Friday");
+        break; 
+     case 7:
+        System.out.println("Saturday");
+        break; 
+        
+            }
+            int day7 =7;
+            switch(day7)
+            {
+    case 1:
+        System.out.println("Sunday");
+        break;
+    case 2:
+        System.out.println("Monday");
+        break;
+    case 3:
+        System.out.println("Tuesday");
+        break; 
+    case 4:
+        System.out.println("Wednesday");
+        break; 
+    case 5:
+        System.out.println("Thursday");
+        break;
+    case 6:
+        System.out.println("Friday");
+        break; 
+     case 7:
+        System.out.println("Saturday");
+        break; 
+        
+            }
+        
+            
+
+            }
+        }
+Sunday
+Monday
+Tuesday
+Wednesday
+Thursday
+Friday
+Saturday
+
+=== Code Execution Successful ===
+    
